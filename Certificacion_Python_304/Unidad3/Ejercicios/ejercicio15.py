@@ -1,0 +1,11 @@
+import random
+nombres =["Oscar","Oscar""Oscar","Oscar"]
+elegidos = random.sample(nombres,2)
+mezclados = nombres.copy()
+random.shuffle(mezclados)
+assert len(set(elegidos)) == 2
+assert sorted(mezclados) == sorted(nombres)
+print(len(elegidos), "selecciones")
+print(len(mezclados), "nombres conservados")
+print("Nombres seleccionados:",",".join(elegidos))
+print("Nombres mezclados:",",".join(mezclados))
